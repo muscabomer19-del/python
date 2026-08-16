@@ -1,0 +1,32 @@
+# 1. Write a function in python th
+
+
+
+
+for i in range (20
+                
+for i( in ange (20)
+print(i)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 1. Write a function in python that takes 2 numbers and multiplies
+
+
+def multiply(num1,num2) :
+    result = num1 *  num2
+    return  resulty
